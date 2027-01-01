@@ -18,6 +18,7 @@ App 按 arm64 真机编译、ldid 假签名，通过 TrollStore（巨魔）安�
 | `build/tools/ldid` | 签名工具 |
 | `build/verify_app.py` | 构建产物校验（Mach-O 签名页、Info.plist 版本、ipa 完整性） |
 | `build/server/print_server.py` | 家里电脑上的打印服务（Windows / Python） |
+| `build/server/pwg_encode.c/.dll/.lib` | 打印加速组件（C 源码 + Windows dll，需和 print_server.py 放同一文件夹） |
 | `build/server/使用说明.txt` | 使用说明（v1.8.2 版文档） |
 | `docs/` | 开发过程中的审计与排查记录（AUDIT / REVIEW / NIGHT_REPORT 等） |
 
