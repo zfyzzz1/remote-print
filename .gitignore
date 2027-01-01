@@ -1,0 +1,7 @@
+build/Payload/
+build/zigpkg/
+build/iPhoneOS16.5.sdk/
+build/.tmp*
+*.unsigned
+*.bak*
+.tmp-tool-results/
